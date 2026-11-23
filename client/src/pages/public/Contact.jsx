@@ -7,7 +7,7 @@ import '../../styles/Contact.css';
 
 function Contact() {
     const { t, lang } = useLang();
-    const [form, setForm] = useState({ name: '', email: '', phone: '', message: '' });
+    const [form, setForm] = useState({ name: '', email: '', phone: '', message: '', website: '' });
     const notify = useNotify();
 
     const handleChange = (e) => setForm({ ...form, [e.target.name]: e.target.value });
@@ -17,7 +17,7 @@ function Contact() {
         try {
             await api.post('contact', { ...form, lang });
             notify(t.contact.success, 'success');
-            setForm({ name: '', email: '', phone: '', message: '' });
+            setForm({ name: '', email: '', phone: '', message: '', website: '' });
         } catch {
             notify(t.contact.error, 'error');
         }
@@ -96,6 +96,20 @@ function Contact() {
                                 onChange={handleChange}
                                 rows="6"
                                 required
+                            />
+                        </div>
+
+                        {/* Honeypot field – hidden from real users, bots fill it automatically */}
+                        <div style={{ position: 'absolute', left: '-9999px', top: '-9999px' }} aria-hidden="true">
+                            <label htmlFor="contact-website">Website</label>
+                            <input
+                                id="contact-website"
+                                type="text"
+                                name="website"
+                                value={form.website}
+                                onChange={handleChange}
+                                tabIndex="-1"
+                                autoComplete="off"
                             />
                         </div>
 
