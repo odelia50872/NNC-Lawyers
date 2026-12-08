@@ -31,7 +31,7 @@ const translations = {
             title: 'הצוות שלנו',
             members: [
                 {
-                    name: 'עו"ד פדהאל נקש', role: 'עורך דין | נוטריון | מייסד המשרד', gender: 'male', bio: `לאחר שסיים את לימודי הבגרות בשנת 1972, עו"ד ז'אן-לוק נקש החל בלימודי משפטים באוניברסיטת פנתאון בפריז בין השנים 1973–1974, ולאחר מכן המשיך את הכשרתו במשפט נוטריוני באוניברסיטת פנתאון-אסאס (Panthéon-Assas) בין השנים 1975–1976. לאחר שירותו בצי הצרפתי בין השנים 1975–1977, הצטרף למשרדו של עו"ד לוסיין אביב (Lucien ABIB), נוטריון בפריז, שם עבד כמתמחה נוטריוני בין השנים 1977–1984.
+                    name: 'עו"ד פדהאל נקש', role: 'עורך דין | נוטריון | מייסד המשרד', gender: 'male', bio: `לאחר שסיים את לימודי הבגרות בשנת 1972, עו"ד פדהאל ז'אן-לוק נקש החל בלימודי משפטים באוניברסיטת פנתאון בפריז בין השנים 1973–1974, ולאחר מכן המשיך את הכשרתו במשפט נוטריוני באוניברסיטת פנתאון-אסאס (Panthéon-Assas) בין השנים 1976-1975. לאחר שירותו בצי הצרפתי בין השנים 1977-1975, הצטרף למשרדו של עו"ד לוסיין אביב (Lucien ABIB), נוטריון בפריז, שם עבד כמתמחה נוטריוני בין השנים 1984-1977.
 במקביל, למד במשך 3 שנים בבית הספר הגבוה ללימודים נוטריוניים בפריז (École Supérieure d'Études Notariales) וקיבל את הדיפלומה של המרכז הגבוה ללימודים נוטריוניים בשנת 1977. בזכות ניסיונו, פתח בשנת 1984 משרד לייעוץ משפטי, וניהל עד שנת 1991 מבנה שהעסיק כעשרה עובדים, בהם מספר מתמחים לעריכת דין.
 בעקבות איחוד מקצועות הייעוץ המשפטי ועריכת הדין בצרפת, הוסמך כעורך דין בינואר 1992. באוגוסט של אותה שנה עלה לישראל עם משפחתו ולמד בקורסי ההסמכה המיועדים למשפטנים מנוסים שהוכשרו בחו"ל בפקולטה למשפטים ברמת אביב.
 הוא התקבל ללשכת עורכי הדין בישראל בנובמבר 1994, לאחר התמחות במשרד עורכי דין בירושלים, והחל לעסוק כעורך דין בדצמבר 1994. ביוני 1997 קיבל רישיון נוטריון בישראל, ובכך חיזק מומחיות כפולה של עורך דין ונוטריון, אותה רכש בשתי מערכות משפט שונות (צרפתית וישראלית).
@@ -40,7 +40,7 @@ const translations = {
                     name: 'עו"ד מיכאל נקש', role: 'עורך דין', gender: 'male', bio: `לאחר שעלה לישראל עם הוריו בשנת 1992, קיבל עו"ד מיכאל נקש את תעודת הבגרות הישראלית, ולאחר מכן המשיך ללמוד מספר שנים לימודי קודש בישיבה ובכולל.\r\n\r\nבוגר הפקולטה למשפטים בקריית אונו, התקבל ללשכת עורכי הדין הישראלית בשנת 2012. לאחר מכן הצטרף למשרד המשפחתי בירושלים, שנוסד על ידי אביו, עו"ד פדהאל ז'אן-לוק נקש, שם הוא פועל מאז.\r\n\r\nבמטרה להעניק ללקוחותיו ליווי משפטי מקיף ומעודכן, עבר בשנת 2019 הכשרה המסמיכה לעריכת ייפויי כוח מתמשכים, ובשנת 2026 קיבל את ההסמכה הנדרשת לתפקיד נוטריון.\r\n\r\nדובר עברית וצרפתית ברמת שפת אם, ובזכות הניסיון שצבר לצד אביו במהלך שנות ההתמחות והעבודה — מיכאל פועל בכלל תחומי המשרד ומלווה לקוחות ישראלים ובינלאומיים בטיפול בתיקיהם.`
                 },
                 {
-                    name: 'עו"ד יעל קובי', role: 'עורכת דין', gender: 'female', bio: `עורכת הדין יעל קובי חברה בלשכת עורכי הדין בישראל מאז שנת 2009. היא בוגרת הפקולטה למשפטים של הקריה האקדמית אונו, ועוסקת במקצוע במשרד שהוקם בירושלים על ידי אביה, עורך הדין פדאל ז'אן-לוק נקש.
+                    name: 'עו"ד יעל קובי', role: 'עורכת דין', gender: 'female', bio: `עורכת הדין יעל קובי חברה בלשכת עורכי הדין בישראל מאז שנת 2009. היא בוגרת הפקולטה למשפטים של הקריה האקדמית אונו, ועוסקת במקצוע במשרד שהוקם בירושלים על ידי אביה, עורך הדין פדהאל ז'אן-לוק נקש.
 עם ניסיון של מעל חמש-עשרה שנה, היא מלווה לקוחות ישראלים ובינלאומיים בכל תחומי הפעילות של המשרד, תוך דגש על גישה המבוססת על הקשבה, זמינות ומציאת פתרונות מותאמים אישית לכל מצב.
 על מנת להעניק ללקוחותיה ליווי משפטי מקיף ועדכני בהתאם להתפתחויות הדין הישראלי, היא הוסמכה בשנת 2019 לעריכת ייפוי כוח מתמשך, ובשנת 2026 הוסמכה כנוטריונית.
 דוברת צרפתית ועברית ברמת שפת אם, עו"ד קובי מעניקה שירות ללקוחות דוברי צרפתית ולקוחות ישראלים, ומייעצת להם ומסייעת להם בצעדיהם האישיים והמקצועיים כאחד.` },
@@ -384,12 +384,12 @@ Admis au Barreau israélien en novembre 1994, après un stage dans le cadre d'un
 Depuis plus de trente ans en Israël et fort d'une expérience professionnelle débutée il y a près de cinquante ans, Maître PJL NAKACHE dirige l'étude entouré d'une équipe d'avocats collaborateurs qualifiés, avec pour objectif d'offrir à sa clientèle un accompagnement rigoureux, personnalisé et efficace tant en droit privé israélien qu'en droit international privé franco-israélien.
 ` },
                 {
-                    name: 'Me Michaël Nakache', role: 'Avocat', gender: 'male', bio: `Après avoir immigré en Israël avec ses parents en 1992, Maître Michaël NAKACHE obtient son baccalauréat israélien avant de poursuivre plusieurs années d'études religieuses en Yéchiva puis en Collel.\r\n\r\nDiplômé de la faculté de droit de Kyriat Ono, il est admis au Barreau israélien en 2012. Il rejoint alors le cabinet familial de Jérusalem, fondé par son père, Maître Pédael Jean-Luc NAKACHE, où il exerce depuis lors.\r\n\r\nSoucieux d'offrir à ses clients un accompagnement juridique complet et actualisé, il suit en 2019 la formation habilitant à la rédaction des mandats de protection future (« Ypouy Koach Mitmacheh »), puis obtient en 2026, la qualification nécessaire à l'exercice des fonctions de notaire.\r\n\r\nParfaitement bilingue en français et en hébreu, et bénéficiant de l'expérience de son père acquis durant ses années de stage et de fonction, Michaël intervient dans l'ensemble des domaines de compétence du cabinet et accompagne une clientèle israélienne et internationale dans le traitement de ses dossiers.`
+                    name: 'Me Michaël Nakache', role: 'Avocat', gender: 'male', bio: `Après avoir immigré en Israël avec ses parents en 1992, Maître Michaël NAKACHE obtient son baccalauréat israélien avant de poursuivre plusieurs années d'études religieuses en Yéchiva puis en Collel.\r\n\r\nDiplômé de la faculté de droit de Kyriat Ono, il est admis au Barreau israélien en 2012. Il rejoint alors le cabinet familial de Jérusalem, fondé par son père, Maître Pédael Jean-Luc NAKACHE, où il exerce depuis lors.\r\n\r\nSoucieux d'offrir à ses clients un accompagnement juridique complet et actualisé, il suit en 2019 la formation habilitant à la rédaction des mandats de protection future (« Ypouy Koa'h Mitmache'h »), puis obtient en 2026, la qualification nécessaire à l'exercice des fonctions de notaire.\r\n\r\nParfaitement bilingue en français et en hébreu, et bénéficiant de l'expérience de son père acquis durant ses années de stage et de fonction, Michaël intervient dans l'ensemble des domaines de compétence du cabinet et accompagne une clientèle israélienne et internationale dans le traitement de ses dossiers.`
                 },
                 {
                     name: 'Me Yaël Cubby', role: 'Avocate', gender: 'female', bio: `Maître Yael CUBBY est avocate au Barreau israélien depuis 2009. Diplômée de la Faculté de droit de Kiryat Ono, elle exerce au sein du cabinet fondé à Jérusalem par son père, Maître Pédael Jean-Luc Nakache.
                     Forte de plus de quinze années d'expérience, elle accompagne une clientèle israélienne et internationale dans l'ensemble des domaines d'activité du cabinet, en privilégiant une approche fondée sur l'écoute, la disponibilité et la recherche de solutions adaptées à chaque situation.
-Afin d'offrir à ses clients un accompagnement juridique complet et conforme aux évolutions du droit israélien, elle a obtenu en 2019 l'habilitation à rédiger des mandats de protection future (« Yipouï Koa'h Mitmatcheh »), puis en 2026 la qualification de notaire.
+Afin d'offrir à ses clients un accompagnement juridique complet et conforme aux évolutions du droit israélien, elle a obtenu en 2019 l'habilitation à rédiger des mandats de protection future (« Ypouy Koa'h Mitmache'h »), puis en 2026 la qualification de notaire.
 Parfaitement bilingue en français et en hébreu, Maître CUBBY intervient auprès d'une clientèle francophone et israélienne, qu'elle conseille et assiste tant dans ses démarches personnelles que professionnelles.
 ` },
 
@@ -432,7 +432,7 @@ Le cabinet accompagne également les associations et organismes à but non lucra
 Notre expertise s'étend également aux démarches en vue de l'obtention de l'autorisation prévue à l'article 46 de l'Ordonnance fiscale israélienne, permettant aux donateurs de bénéficier des avantages fiscaux attachés à leurs dons. Le cabinet accompagne les associations tout au long de cette procédure, depuis la préparation du dossier jusqu'à l'obtention des autorisations requises, contribuant ainsi à renforcer leur capacité de financement et leur développement.
 Notre objectif est d'offrir aux entreprises et aux associations un accompagnement juridique fiable, pragmatique et réactif, leur permettant de se consacrer pleinement au développement de leurs activités en toute sécurité juridique.`},
                 {
-                    title: `mandat de protection future`, desc: 'Planification anticipée pour la gestion de vos affaires personnelles et médicales.', bio: `L'Etude propose à sa clientèle la possibilité de rédiger des mandats de protection future (procurations continues) (« Ypouy Koa'h Mitmache'h »).
+                    title: `Mandat de protection future`, desc: 'Planification anticipée pour la gestion de vos affaires personnelles et médicales.', bio: `L'Etude propose à sa clientèle la possibilité de rédiger des mandats de protection future (procurations continues) (« Ypouy Koa'h Mitmache'h »).
 Le mandat de protection future est un outil juridique essentiel permettant à toute personne majeure de planifier à l'avance la gestion de ses affaires personnelles, patrimoniales et médicales pour le cas où elle ne serait plus en mesure de prendre elle-même certaines décisions à l'avenir (AVC, alzheimer, ou autres accidents cérébrales).
 Ce dispositif, prévu par la législation israélienne, permet de désigner une ou plusieurs personnes de confiance chargées d'agir conformément aux instructions préalablement définies par le mandant. Il constitue une alternative moderne aux procédures de mise sous tutelle et permet de préserver l'autonomie de la personne tout en assurant la protection de ses intérêts.
 Le cabinet accompagne ses clients dans l'élaboration et la rédaction de mandats de protection future adaptés à leur situation familiale et patrimoniale. Nous les assistons dans la définition des pouvoirs confiés au mandataire, qu'ils concernent la gestion des biens, les questions financières, les décisions relatives au logement ou encore certains aspects de la prise en charge personnelle et médicale.
@@ -471,9 +471,9 @@ Cette gestion personnalisée permet aux propriétaires, notamment ceux résidant
             directContact: 'Contact direct',
             contacts: [
                 { name: 'Secrétariat', phone: '02-6437311' },
-                { name: 'Me Pedaël Nakache' },
-                { name: 'Mr Michaël Nakache' },
-                { name: 'Mme Yaël Cubby' },
+                { name: 'Me Pedaël Jean-Luc Nakache' },
+                { name: 'Me Michaël Nakache' },
+                { name: 'Me Yaël Cubby' },
                 { name: 'Mr Yossef Cubby', },
             ],
         },
